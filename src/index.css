@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LeaseWise Design System
+   Theme: "Local Connection, Global Standard"
+   Primary: Deep Emerald Green (Trust, Growth, Luxury)
+   Accent: Warm Gold/Burnt Orange (Energy, Local Culture, Vitality)
+   All colors in HSL format
+*/
+
+@layer base {
+  :root {
+    /* Core backgrounds */
+    --background: 214 20% 98%;
+    --foreground: 239 66% 12%;
+
+    /* Cards & Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 239 66% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 239 66% 12%;
+
+    /* Primary: Navy (#121358) */
+    --primary: 239 66% 21%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Soft Indigo-Ice (#232F72 styled tint) */
+    --secondary: 231 40% 94%;
+    --secondary-foreground: 239 66% 15%;
+
+    /* Muted surfaces */
+    --muted: 214 20% 96%;
+    --muted-foreground: 231 15% 45%;
+
+    /* Accent: Vibrant Teal (#36ADA3) */
+    --accent: 175 52% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 214 20% 88%;
+    --input: 214 20% 88%;
+    --ring: 175 52% 45%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar - Navy (#121358) background with Indigo (#232F72) & Teal (#36ADA3) items */
+    --sidebar-background: 239 66% 21%;
+    --sidebar-foreground: 214 30% 90%;
+    --sidebar-primary: 175 52% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 231 53% 29%;
+    --sidebar-accent-foreground: 214 30% 96%;
+    --sidebar-border: 231 53% 25%;
+    --sidebar-ring: 175 52% 45%;
+
+    /* Custom LeaseWise tokens */
+    --emerald-glow: 175 52% 45%;
+    --gold: 38 90% 55%;
+    --gold-soft: 231 40% 94%;
+    --burnt-orange: 175 52% 45%;
+  }
+
+  .dark {
+    --background: 239 66% 8%;
+    --foreground: 214 30% 94%;
+
+    --card: 239 50% 12%;
+    --card-foreground: 214 30% 94%;
+
+    --popover: 239 50% 12%;
+    --popover-foreground: 214 30% 94%;
+
+    --primary: 175 52% 45%;
+    --primary-foreground: 239 66% 8%;
+
+    --secondary: 231 40% 18%;
+    --secondary-foreground: 214 30% 94%;
+
+    --muted: 231 40% 18%;
+    --muted-foreground: 214 20% 65%;
+
+    --accent: 214 49% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 231 30% 20%;
+    --input: 231 30% 20%;
+    --ring: 175 52% 45%;
+
+    --sidebar-background: 239 66% 8%;
+    --sidebar-foreground: 214 30% 90%;
+    --sidebar-primary: 175 52% 45%;
+    --sidebar-primary-foreground: 239 66% 8%;
+    --sidebar-accent: 231 40% 18%;
+    --sidebar-accent-foreground: 214 30% 94%;
+    --sidebar-border: 231 30% 20%;
+    --sidebar-ring: 175 52% 45%;
+
+    --emerald-glow: 175 52% 45%;
+    --gold: 38 85% 55%;
+    --gold-soft: 239 40% 16%;
+    --burnt-orange: 175 52% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-emerald-glow;
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--emerald-glow)) 50%, hsl(var(--gold) / 0.3) 100%);
+  }
+
+  .gradient-gold {
+    background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--burnt-orange)) 100%);
+  }
+
+  .glass {
+    @apply backdrop-blur-md bg-background/80 border border-border/50;
+  }
+
+  .shadow-glow {
+    box-shadow: 0 0 60px hsl(var(--primary) / 0.15), 0 20px 40px hsl(var(--foreground) / 0.08);
+  }
+
+  .shadow-gold-glow {
+    box-shadow: 0 0 40px hsl(var(--gold) / 0.25);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <defs>
+        <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#121358" />
+            <stop offset="100%" stop-color="#2F578A" />
+        </linearGradient>
+        <linearGradient id="leafGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#36ADA3" />
+            <stop offset="100%" stop-color="#2F578A" />
+        </linearGradient>
+    </defs>
+    <!-- Outer Ring -->
+    <circle cx="50" cy="50" r="46" stroke="url(#ringGradient)" stroke-width="3.5" fill="#FFFFFF" />
+    <circle cx="50" cy="50" r="43" stroke="#2F578A" stroke-width="0.5" fill="none" opacity="0.3" />
+    <!-- Monogram LW -->
+    <text x="50" y="67" font-size="44" font-family="Times New Roman, serif" font-weight="bold" fill="#121358" text-anchor="middle" letter-spacing="-1">
+        LW
+    </text>
+    <!-- Leaf -->
+    <path d="M52 38 Q 60 28 72 32 Q 68 45 52 38 Z" fill="url(#leafGradient)" />
+    <path d="M52 38 Q 62 34 72 32" stroke="#232F72" stroke-width="0.5" fill="none" />
+    <!-- Swoosh -->
+    <path d="M35 72 Q 50 82 75 65" stroke="url(#ringGradient)" stroke-width="2.5" stroke-linecap="round" fill="none" />
+</svg>
